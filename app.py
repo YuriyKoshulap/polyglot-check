@@ -73,7 +73,7 @@ with right_chart:
         y=heat["Task"],
         zmin=0,
         zmax=1,
-        colorscale=[[0,"#ef4444"],[0.499,"#ef4444"],[0.5,"#22c55e"],[1,"#22c55e"]],
+        colorscale=[[0,"#d9dee7"],[0.499,"#d9dee7"],[0.5,"#5b8ff9"],[1,"#5b8ff9"]],
         showscale=False,
         text=labels,
         texttemplate="%{text}",
