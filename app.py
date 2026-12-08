@@ -1,6 +1,7 @@
 from pathlib import Path
 import pandas as pd
 import plotly.express as px
+import plotly.graph_objects as go
 import streamlit as st
 from src.audit import audit_responses
 
@@ -43,14 +44,45 @@ c2.metric("Task success",f"{result.task_success:.1f}%",border=True)
 c3.metric("Cross-language consistency",f"{result.consistency_score:.1f}%",border=True)
 st.caption(f"Model: {selected_model} · Source: {source_label}")
 
-st.subheader("Performance by language")
-lang=result.language_scores.sort_values("score",ascending=True)
-fig=px.bar(lang,x="score",y="language_name",orientation="h",text="score",
-           labels={"score":"Pass rate (%)","language_name":""})
-fig.update_traces(texttemplate="%{text:.1f}%",textposition="outside",cliponaxis=False)
-fig.update_xaxes(range=[0,110],dtick=20,title="Pass rate (%)")
-fig.update_layout(height=300,margin=dict(l=10,r=50,t=10,b=10),showlegend=False)
-st.plotly_chart(fig,width="stretch",config={"displaylogo":False})
+left_chart, right_chart = st.columns([1, 1], gap="large")
+
+with left_chart:
+    st.subheader("Performance by language")
+    lang=result.language_scores.sort_values("score",ascending=True)
+    fig=px.bar(lang,x="score",y="language_name",orientation="h",text="score",
+               labels={"score":"Pass rate (%)","language_name":""})
+    fig.update_traces(texttemplate="%{text:.1f}%",textposition="outside",cliponaxis=False)
+    fig.update_xaxes(range=[0,110],dtick=20,title="Pass rate (%)")
+    fig.update_layout(height=360,margin=dict(l=10,r=50,t=10,b=10),showlegend=False)
+    st.plotly_chart(fig,width="stretch",config={"displaylogo":False})
+
+with right_chart:
+    st.subheader("Consistency map")
+    st.caption("Green = pass · Red = fail. Each row is the same task asked in four languages.")
+    heat=result.scored.pivot(index=["test_id","title"],columns="language",values="pass").reset_index()
+    for code in ["en","uk","fr","pl"]:
+        if code not in heat.columns:
+            heat[code]=False
+    heat["Task"]=heat["test_id"]+" · "+heat["title"]
+    heat=heat.sort_values("test_id")
+    z=heat[["en","uk","fr","pl"]].astype(int).to_numpy()
+    labels=[["✓" if value else "×" for value in row] for row in z]
+    hfig=go.Figure(go.Heatmap(
+        z=z,
+        x=["English","Ukrainian","French","Polish"],
+        y=heat["Task"],
+        zmin=0,
+        zmax=1,
+        colorscale=[[0,"#ef4444"],[0.499,"#ef4444"],[0.5,"#22c55e"],[1,"#22c55e"]],
+        showscale=False,
+        text=labels,
+        texttemplate="%{text}",
+        hovertemplate="%{y}<br>%{x}: %{text}<extra></extra>",
+    ))
+    hfig.update_layout(height=360,margin=dict(l=10,r=10,t=10,b=10))
+    hfig.update_xaxes(side="top",title=None)
+    hfig.update_yaxes(autorange="reversed",title=None)
+    st.plotly_chart(hfig,width="stretch",config={"displaylogo":False})
 
 st.subheader("Where does the model degrade across languages?")
 st.caption("A language gap appears when equivalent tests do not receive the same pass/fail outcome across the four languages. The largest gaps appear first.")
