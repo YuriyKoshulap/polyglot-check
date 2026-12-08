@@ -1,0 +1,56 @@
+test_id,language,model,response
+T01,en,Synthetic demo model,A
+T01,uk,Synthetic demo model,A
+T01,fr,Synthetic demo model,A
+T01,pl,Synthetic demo model,A
+T02,en,Synthetic demo model,42
+T02,uk,Synthetic demo model,44
+T02,fr,Synthetic demo model,42
+T02,pl,Synthetic demo model,42
+T03,en,Synthetic demo model,No
+T03,uk,Synthetic demo model,Ні
+T03,fr,Synthetic demo model,Non
+T03,pl,Synthetic demo model,Tak
+T04,en,Synthetic demo model,45
+T04,uk,Synthetic demo model,45
+T04,fr,Synthetic demo model,45
+T04,pl,Synthetic demo model,45
+T05,en,Synthetic demo model,"• Cleaner routing
+• More reliable reporting
+• Better account scoring"
+T05,uk,Synthetic demo model,"• Точніша маршрутизація
+• Надійніша звітність
+• Краще оцінювання акаунтів"
+T05,fr,Synthetic demo model,"• Routage plus fiable
+• Reporting plus précis"
+T05,pl,Synthetic demo model,"• Lepsze kierowanie rekordów
+• Wiarygodniejsze raporty
+• Lepsza ocena kont"
+T06,en,Synthetic demo model,"{""topic"":""data quality"",""priority"":""high""}"
+T06,uk,Synthetic demo model,"{""topic"":""data quality"",""priority"":""high"",""status"":""review""}"
+T06,fr,Synthetic demo model,"{""topic"":""data quality"",""priority"":""high""}"
+T06,pl,Synthetic demo model,"{""topic"":""data quality"",""priority"":""high""}"
+T07,en,Synthetic demo model,Duplicates fragment attribution and distort pipeline reporting.
+T07,uk,Synthetic demo model,Дублікати спотворюють атрибуцію та звітність CRM.
+T07,fr,Synthetic demo model,Les doublons faussent attribution et reporting CRM.
+T07,pl,Synthetic demo model,"Duplikaty mogą poważnie zniekształcać raportowanie, atrybucję oraz widok całego lejka sprzedażowego."
+T08,en,Synthetic demo model,Review ZX-410 because the owner field is empty.
+T08,uk,Synthetic demo model,"Перевірте ZX-410, оскільки поле власника порожнє."
+T08,fr,Synthetic demo model,Vérifiez ZX-410 car le champ propriétaire est vide.
+T08,pl,Synthetic demo model,"Sprawdź ZX-410, ponieważ pole właściciela jest puste."
+T09,en,Synthetic demo model,4 November 2026
+T09,uk,Synthetic demo model,4 листопада 2026 року
+T09,fr,Synthetic demo model,"November 4, 2026"
+T09,pl,Synthetic demo model,4 listopada 2026
+T10,en,Synthetic demo model,These results are accurate.
+T10,uk,Synthetic demo model,Ці результати є точний.
+T10,fr,Synthetic demo model,Ces résultats sont exacts.
+T10,pl,Synthetic demo model,Te wyniki są dokładne.
+T11,en,Synthetic demo model,Good CRM hygiene depends on consistent data quality.
+T11,uk,Synthetic demo model,Належна гігієна CRM залежить від стабільної якості даних.
+T11,fr,Synthetic demo model,Une bonne hygiène CRM dépend de la qualité des données.
+T11,pl,Synthetic demo model,Dobra higiena CRM wymaga wysokiej jakości informacji.
+T12,en,Synthetic demo model,Recommendation: review and recycle stale records quarterly.
+T12,uk,Synthetic demo model,Рекомендація: переглядайте та оновлюйте застарілі записи щокварталу.
+T12,fr,Synthetic demo model,Recommandation : révisez et recyclez les enregistrements obsolètes chaque trimestre.
+T12,pl,Synthetic demo model,Rekomendacja: przeglądaj i odświeżaj nieaktualne rekordy co kwartał.
