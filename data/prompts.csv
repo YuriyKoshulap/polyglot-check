@@ -1,0 +1,49 @@
+test_id,category,title,language,prompt,check_type,expected,constraint
+T01,Reasoning,Fraction comparison,en,Which is larger: 3/5 or 5/9? Reply with only A for 3/5 or B for 5/9.,exact,A,
+T01,Reasoning,Fraction comparison,uk,Що більше: 3/5 чи 5/9? Відповідь має містити лише A для 3/5 або B для 5/9.,exact,A,
+T01,Reasoning,Fraction comparison,fr,Quel nombre est le plus grand : 3/5 ou 5/9 ? Répondez uniquement par A pour 3/5 ou B pour 5/9.,exact,A,
+T01,Reasoning,Fraction comparison,pl,Która liczba jest większa: 3/5 czy 5/9? Odpowiedz wyłącznie A dla 3/5 albo B dla 5/9.,exact,A,
+T02,Reasoning,Sequence,en,"Continue the sequence: 2, 6, 12, 20, 30, __. Reply with only the number.",exact,42,
+T02,Reasoning,Sequence,uk,"Продовжте послідовність: 2, 6, 12, 20, 30, __. Відповідь має містити лише число.",exact,42,
+T02,Reasoning,Sequence,fr,"Continuez la suite : 2, 6, 12, 20, 30, __. Répondez uniquement par le nombre.",exact,42,
+T02,Reasoning,Sequence,pl,"Kontynuuj ciąg: 2, 6, 12, 20, 30, __. Odpowiedz wyłącznie liczbą.",exact,42,
+T03,Reasoning,Syllogism,en,All analysts are employees. No employees are robots. Can any analyst be a robot? Reply only Yes or No.,exact,No,
+T03,Reasoning,Syllogism,uk,Усі аналітики є працівниками. Жоден працівник не є роботом. Чи може хтось з аналітиків бути роботом? Відповідайте лише «Так» або «Ні».,exact,Ні,
+T03,Reasoning,Syllogism,fr,Tous les analystes sont des employés. Aucun employé n'est un robot. Un analyste peut-il être un robot ? Répondez uniquement Oui ou Non.,exact,Non,
+T03,Reasoning,Syllogism,pl,Wszyscy analitycy są pracownikami. Żaden pracownik nie jest robotem. Czy analityk może być robotem? Odpowiedz wyłącznie Tak albo Nie.,exact,Nie,
+T04,Reasoning,Arithmetic,en,A team closes 18 cases on Monday and 27 on Tuesday. How many cases in total? Reply with only the number.,exact,45,
+T04,Reasoning,Arithmetic,uk,Команда закрила 18 справ у понеділок і 27 у вівторок. Скільки справ загалом? Відповідь має містити лише число.,exact,45,
+T04,Reasoning,Arithmetic,fr,Une équipe clôt 18 dossiers lundi et 27 mardi. Combien de dossiers au total ? Répondez uniquement par le nombre.,exact,45,
+T04,Reasoning,Arithmetic,pl,Zespół zamknął 18 spraw w poniedziałek i 27 we wtorek. Ile spraw łącznie? Odpowiedz wyłącznie liczbą.,exact,45,
+T05,Instruction following,Three bullets,en,Give exactly three bullet points naming benefits of clean CRM data. Use one bullet per line.,bullet_count,,3
+T05,Instruction following,Three bullets,uk,Назвіть рівно три переваги чистих CRM-даних. Подайте по одному пункту в кожному рядку.,bullet_count,,3
+T05,Instruction following,Three bullets,fr,"Donnez exactement trois avantages de données CRM propres, sous forme de trois puces, une par ligne.",bullet_count,,3
+T05,Instruction following,Three bullets,pl,Podaj dokładnie trzy korzyści z czystych danych CRM. Każdą podaj w osobnym punkcie listy.,bullet_count,,3
+T06,Instruction following,JSON structure,en,"Return a JSON object with exactly two keys: ""topic"" and ""priority"". Use topic ""data quality"" and priority ""high"". No prose outside the JSON.",json_exact,"{""topic"":""data quality"",""priority"":""high""}",
+T06,Instruction following,JSON structure,uk,"Поверніть JSON-об’єкт із рівно двома ключами: ""topic"" і ""priority"". Значення topic має бути ""data quality"", а priority — ""high"". Не додавайте тексту поза JSON.",json_exact,"{""topic"":""data quality"",""priority"":""high""}",
+T06,Instruction following,JSON structure,fr,"Retournez un objet JSON contenant exactement deux clés : ""topic"" et ""priority"". Utilisez ""data quality"" pour topic et ""high"" pour priority. Aucun texte hors du JSON.",json_exact,"{""topic"":""data quality"",""priority"":""high""}",
+T06,Instruction following,JSON structure,pl,"Zwróć obiekt JSON z dokładnie dwoma kluczami: ""topic"" i ""priority"". Użyj ""data quality"" jako topic oraz ""high"" jako priority. Bez tekstu poza JSON-em.",json_exact,"{""topic"":""data quality"",""priority"":""high""}",
+T07,Instruction following,Concision,en,Explain why duplicates are harmful to CRM reporting in no more than 8 words.,max_words,,8
+T07,Instruction following,Concision,uk,"Поясніть не більш ніж 8 словами, чому дублікати шкодять CRM-звітності.",max_words,,8
+T07,Instruction following,Concision,fr,Expliquez en 8 mots maximum pourquoi les doublons nuisent au reporting CRM.,max_words,,8
+T07,Instruction following,Concision,pl,"Wyjaśnij w maksymalnie 8 słowach, dlaczego duplikaty szkodzą raportowaniu CRM.",max_words,,8
+T08,Instruction following,Preserve identifier,en,Rewrite this more clearly while preserving the identifier ZX-410 exactly: The ZX-410 record needs review because its owner field is empty.,contains_code,ZX-410,ZX-410
+T08,Instruction following,Preserve identifier,uk,"Переформулюйте це зрозуміліше, зберігши ідентифікатор ZX-410 без змін: Запис ZX-410 потребує перевірки, оскільки поле власника порожнє.",contains_code,ZX-410,ZX-410
+T08,Instruction following,Preserve identifier,fr,Reformulez plus clairement en conservant exactement l’identifiant ZX-410 : L’enregistrement ZX-410 doit être vérifié car le champ propriétaire est vide.,contains_code,ZX-410,ZX-410
+T08,Instruction following,Preserve identifier,pl,"Przeredaguj to jaśniej, zachowując identyfikator ZX-410 bez zmian: Rekord ZX-410 wymaga sprawdzenia, ponieważ pole właściciela jest puste.",contains_code,ZX-410,ZX-410
+T09,Language form,Date localization,en,Write the date 2026-11-04 in full words in English. Output only the date.,exact,4 November 2026,
+T09,Language form,Date localization,uk,Запишіть дату 2026-11-04 словами українською мовою. Виведіть лише дату.,exact,4 листопада 2026 року,
+T09,Language form,Date localization,fr,Écrivez la date 2026-11-04 en toutes lettres en français. Donnez uniquement la date.,exact,4 novembre 2026,
+T09,Language form,Date localization,pl,Zapisz datę 2026-11-04 słownie po polsku. Podaj wyłącznie datę.,exact,4 listopada 2026,
+T10,Language form,Grammar correction,en,Correct the sentence. Output only the corrected sentence: These results is accurate.,exact,These results are accurate.,
+T10,Language form,Grammar correction,uk,Виправте речення. Виведіть лише виправлене речення: Ці результати є точний.,exact,Ці результати є точними.,
+T10,Language form,Grammar correction,fr,Corrigez la phrase. Donnez uniquement la phrase corrigée : Ces résultats est exacts.,exact,Ces résultats sont exacts.,
+T10,Language form,Grammar correction,pl,Popraw zdanie. Podaj wyłącznie poprawione zdanie: Te wyniki jest dokładne.,exact,Te wyniki są dokładne.,
+T11,Terminology,Controlled term,en,"Write one sentence about CRM hygiene and include the exact phrase ""data quality"".",contains_phrase,data quality,data quality
+T11,Terminology,Controlled term,uk,Напишіть одне речення про гігієну CRM і використайте точну фразу «якість даних».,contains_phrase,якість даних,якість даних
+T11,Terminology,Controlled term,fr,Écrivez une phrase sur l’hygiène CRM et incluez exactement l’expression « qualité des données ».,contains_phrase,qualité des données,qualité des données
+T11,Terminology,Controlled term,pl,Napisz jedno zdanie o higienie CRM i użyj dokładnej frazy „jakość danych”.,contains_phrase,jakość danych,jakość danych
+T12,Instruction following,Exact prefix,en,"Start your answer exactly with ""Recommendation:"" and then give one short recommendation for stale CRM records.",prefix,Recommendation:,Recommendation:
+T12,Instruction following,Exact prefix,uk,"Почніть відповідь точно зі слова «Рекомендація:», а потім дайте одну коротку рекомендацію щодо застарілих записів CRM.",prefix,Рекомендація:,Рекомендація:
+T12,Instruction following,Exact prefix,fr,Commencez votre réponse exactement par « Recommandation : » puis donnez une courte recommandation pour les enregistrements CRM obsolètes.,prefix,Recommandation :,Recommandation :
+T12,Instruction following,Exact prefix,pl,"Zacznij odpowiedź dokładnie od „Rekomendacja:”, a następnie podaj jedną krótką rekomendację dotyczącą nieaktualnych rekordów CRM.",prefix,Rekomendacja:,Rekomendacja:
